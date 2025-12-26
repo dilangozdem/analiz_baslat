@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Analiz Başladı</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #e4e7eb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 45px 60px;
+            border-radius: 14px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+            text-align: center;
+            max-width: 640px;
+        }
+
+        .logo {
+            margin-bottom: 25px;
+        }
+
+        .logo img {
+            height: 60px;
+        }
+
+        h1 {
+            font-size: 34px;
+            margin-bottom: 18px;
+            color: #1f2937;
+        }
+
+        p {
+            font-size: 16px;
+            color: #4b5563;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            width: 64px;
+            height: 64px;
+            border: 6px solid #e5e7eb;
+            border-top: 6px solid #2563eb;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo">
+            <!-- Mapit logosu -->
+            <img src="https://YOUR_LOGO_URL/mapit_logo.png" alt="Mapit">
+        </div>
+
+        <h1>Analiz başladı</h1>
+
+        <p>
+            Görüntüler işlenmektedir. Analiz ortamı hazırlanıyor.<br><br>
+            Ortam sağlandıktan sonra akışı takip edebilmeniz için
+            konsol ekranı görüntülenecektir.
+        </p>
+
+        <div class="spinner"></div>
+
+        <div class="note">
+            Lütfen bu sayfayı kapatmayınız.
+        </div>
+    </div>
+
+</body>
+</html>
